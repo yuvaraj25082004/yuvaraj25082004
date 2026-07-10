@@ -1,23 +1,25 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yuvaraji%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20%26%20Mobile%20Developer%20%7C%20Building%20Scalable%2C%20Socially%20Impactful%20Solutions&descAlignY=62&descSize=16)
+<div align="center">
 
-<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yuvaraji%20S&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer%20%7C%20Building%20Scalable%2C%20Socially%20Impactful%20Solutions&descAlignY=58&descSize=14" width="100%"/>
+
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I%27m+Yuvaraji+%F0%9F%91%8B;Full-Stack+%26+Mobile+App+Developer;Agri-Tech+Innovator+%7C+FarmMillet+Builder;Open+Source+Enthusiast+%7C+SDG+Champion" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Hey+there%2C+I%27m+Yuvaraji+%F0%9F%91%8B;Full-Stack+%26+Mobile+App+Developer;Agri-Tech+Innovator+%7C+FarmMillet+Builder;Open+Source+Enthusiast+%7C+SDG+Champion" alt="Typing SVG" />
 </a>
-</p>
 
-<p align="center">
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=yuvaraj25082004&color=70a5fd&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 <a href="https://github.com/yuvaraj25082004"><img src="https://img.shields.io/github/followers/yuvaraj25082004?style=flat-square&color=70a5fd&logo=github&logoColor=white" alt="Followers"/></a>
 <a href="https://linkedin.com/in/yuvaraji-s"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:yuvi25082004@gmail.com"><img src="https://img.shields.io/badge/Email-yuvi25082004%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```python
 #!/usr/bin/env python3
@@ -25,10 +27,10 @@
 
 class Developer:
     def __init__(self):
-        self.name       = "Yuvaraji S"
-        self.location   = "Chennai, India 🇮🇳"
-        self.degree     = "B.Tech IT @ SIMATS (2022–2026)"
-        self.cgpa       = 8.3 / 10
+        self.name    = "Yuvaraji S"
+        self.location = "Chennai, India 🇮🇳"
+        self.degree  = "B.Tech IT @ SIMATS (2022–2026)"
+        self.cgpa    = 8.3 / 10
 
         self.stack = [
             "Python", "Java", "Kotlin", "JavaScript",
@@ -101,34 +103,42 @@ print(me.motto())
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<div align="center">
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=yuvaraj25082004&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvaraj25082004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</p>
+
+</div>
 
 ---
 
 ## 🔥 Streak Stats
 
-<p align="center">
+<div align="center">
+
 <img src="https://streak-stats.demolab.com?user=yuvaraj25082004&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/>
-</p>
+
+</div>
 
 ---
 
 ## 📈 Activity Graph
 
-<p align="center">
+<div align="center">
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=yuvaraj25082004&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
-</p>
+
+</div>
 
 ---
 
 ## 🏆 Trophy Wall
 
-<p align="center">
+<div align="center">
+
 <img src="https://github-profile-trophy.vercel.app/?username=yuvaraj25082004&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</p>
+
+</div>
 
 ---
 
@@ -163,21 +173,15 @@ print(me.motto())
 
 ## 🚀 Featured Projects
 
-<p align="center">
-
 | 🗂️ Project | 🛠️ Stack | ✨ Highlights |
 |:---|:---|:---|
 | 🌾 **FarmMillet** — Millets Value Chain Platform | `Kotlin` `PHP` `SQLite` `Flask` | Agri-tech marketplace · Offline-first architecture · Traceability & secure payments · SDG 2 & SDG 8 |
 | ⚡ **Latency Optimizer** — File Retrieval Research | `Python` `Algorithms` | Reduced storage latency bottlenecks · National Conference STAR SUMMIT |
 | 🛡️ **Cloud Security Analytics** — AI Threat Detection | `Python` `Scikit-learn` `SVM` | Real-time cloud threat detection · Enhanced accuracy · National Conference STAR SUMMIT |
 
-</p>
-
 ---
 
 ## 🏅 Achievements
-
-<p align="center">
 
 | 🎖️ | Achievement | Details |
 |:---:|:---|:---|
@@ -189,21 +193,15 @@ print(me.motto())
 | 📚 | **HSC — 82%** | Bhagavan Higher Secondary School · 2020–2022 |
 | 🌟 | **SSLC — 92%** | Bhagavan Higher Secondary School · 2018–2020 |
 
-</p>
-
 ---
 
 ## 🎓 Education
-
-<p align="center">
 
 | 🎓 Degree | 🏫 Institution | 📅 Year | 📊 Score |
 |:---|:---|:---:|:---:|
 | B.Tech — Information Technology | Saveetha Institute of Medical & Technical Sciences (SIMATS) | 2022–2026 | **8.3/10** |
 | Higher Secondary (XII) | Bhagavan Higher Secondary School | 2020–2022 | **82%** |
 | Secondary (X) | Bhagavan Higher Secondary School | 2018–2020 | **92%** |
-
-</p>
 
 ---
 
@@ -219,7 +217,7 @@ print(me.motto())
 
 ---
 
-<p align="center">
+<div align="center">
 
 ### 💬 Let's Connect & Build Something Amazing!
 
@@ -231,6 +229,6 @@ print(me.motto())
 
 *"Code with purpose. Ship with impact."* 🚀
 
-</p>
+</div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
