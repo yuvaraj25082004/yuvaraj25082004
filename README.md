@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yuvaraji%20S&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer%20%7C%20Building%20Scalable%2C%20Socially%20Impactful%20Solutions&descAlignY=58&descSize=14" width="100%"/>
+# 👋 Hi, I'm Yuvaraji S
+
+**Full-Stack & Mobile Developer | Building Scalable, Socially Impactful Solutions**
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Hey+there%2C+I%27m+Yuvaraji+%F0%9F%91%8B;Full-Stack+%26+Mobile+App+Developer;Agri-Tech+Innovator+%7C+FarmMillet+Builder;Open+Source+Enthusiast+%7C+SDG+Champion" alt="Typing SVG" />
@@ -231,4 +233,4 @@ print(me.motto())
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+*Thanks for stopping by!* ⭐
